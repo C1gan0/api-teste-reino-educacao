@@ -4,3 +4,9 @@ API desenvolvida para teste técnico da Reino Educação. Permite CRUD de client
 # Tecnologias
 - Node.js
 - Express
+
+# Rodar localmente
+1. Clonar o repositório
+2. `npm install`
+3. `npx nodemon index.js`
+4. Acessar: http://localhost:3000/clientes
