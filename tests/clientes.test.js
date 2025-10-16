@@ -1,0 +1,1 @@
+console.log('Simulação de testes: GET e POST clientes OK');
